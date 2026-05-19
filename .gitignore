@@ -46,3 +46,8 @@ tmp/
 # =========================
 .DS_Store
 Thumbs.db
+
+
+# Allure local cache
+.allure/*
+!.allure/.gitkeep
